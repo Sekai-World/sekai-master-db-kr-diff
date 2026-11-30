@@ -58,16 +58,6 @@
     "endAt": 4102412399000
   },
   {
-    "homeBannerId": 1226,
-    "seq": 170,
-    "homeBannerType": "event",
-    "assetbundleName": "event_overcome_2025",
-    "transitionDestinationType": "event",
-    "transitionDestinationId": 187,
-    "startAt": 1795154400000,
-    "endAt": 1796018399000
-  },
-  {
     "homeBannerId": 1229,
     "seq": 200,
     "homeBannerType": "general",
@@ -96,6 +86,16 @@
     "transitionDestinationId": 864,
     "startAt": 1796007600000,
     "endAt": 1796871599000
+  },
+  {
+    "homeBannerId": 1236,
+    "seq": 170,
+    "homeBannerType": "event",
+    "assetbundleName": "event_lookup_2025",
+    "transitionDestinationType": "event",
+    "transitionDestinationId": 188,
+    "startAt": 1796018400000,
+    "endAt": 1796882399000
   },
   {
     "homeBannerId": 30012,
