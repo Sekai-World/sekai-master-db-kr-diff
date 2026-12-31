@@ -58,16 +58,6 @@
     "endAt": 4102412399000
   },
   {
-    "homeBannerId": 1251,
-    "seq": 170,
-    "homeBannerType": "event",
-    "assetbundleName": "event_hope_2025",
-    "transitionDestinationType": "event",
-    "transitionDestinationId": 190,
-    "startAt": 1797832800000,
-    "endAt": 1798696799000
-  },
-  {
     "homeBannerId": 1259,
     "seq": 50,
     "homeBannerType": "general",
@@ -76,6 +66,16 @@
     "transitionDestinationId": 880,
     "startAt": 1798686000000,
     "endAt": 1799031599000
+  },
+  {
+    "homeBannerId": 1263,
+    "seq": 170,
+    "homeBannerType": "event",
+    "assetbundleName": "event_celebrate_2025",
+    "transitionDestinationType": "event",
+    "transitionDestinationId": 191,
+    "startAt": 1798696800000,
+    "endAt": 1799647200000
   },
   {
     "homeBannerId": 1264,
@@ -105,6 +105,16 @@
     "transitionDestinationType": "billing_shop_for_jewel",
     "startAt": 1798597800000,
     "endAt": 1799636399000
+  },
+  {
+    "homeBannerId": 1267,
+    "seq": 190,
+    "homeBannerType": "general",
+    "assetbundleName": "banner_virtuallive444",
+    "transitionDestinationType": "virtual_live",
+    "transitionDestinationId": 444,
+    "startAt": 1798696800000,
+    "endAt": 1798988399000
   },
   {
     "homeBannerId": 1269,
